@@ -12,8 +12,8 @@ Die Seite enthält:
 - planmäßige Uhrzeit je Spiel
 - Teamlogos und Links zu Teamseiten
 - MVPs mit Spielerinnenlinks
-- Kurzberichte aus VBL-Spielartikeln bzw. neutralen Spieldaten
-- Links zu Spieldetails, Statistik-PDF, Spielartikeln und YouTube-Video
+- Kurzberichte mit drei bis vier Sätzen aus VBL-Nachberichten und offiziellen Spieldaten
+- Links zu Spieldetails, offiziellem SAMS-Spielbericht, VBL-Spielstatistik, VBL-Artikeln und YouTube-Video
 - Punkteverlauf als Kreis-Kette
 - Tabellenverlauf und Abschlusstabellen
 - Kreuztabelle
@@ -28,7 +28,7 @@ Die Seite besteht nur aus statischen Dateien:
 - `index.html` - HTML-Struktur
 - `styles.css` - Layout und Responsive Design
 - `app.js` - Rendering, Filter, Sortierung und Berechnungen
-- `games.js` - Spieldaten, Links, Logos, MVPs und YouTube-Aufrufe
+- `games.js` - Spieldaten, Links, VBL-Artikel, Logos, MVPs und YouTube-Aufrufe
 - `cross-table.js` - Kreuztabelle der Liga
 
 Es gibt keinen Build-Schritt und keine Server-Abhängigkeit.
@@ -136,6 +136,8 @@ git push
 
 Die Teamlogos, Spieldetails, Statistik-PDFs, Spielartikel und YouTube-Videos werden extern verlinkt. Bildergalerien sind derzeit nicht hinterlegt.
 
+Die VBL-Spielstatistik zu Spiel #3100 ist unter dem offiziellen Saisonpfad nicht verfügbar (HTTP 404). Der offizielle SAMS-Spielbericht ist davon unabhängig verlinkt.
+
 ## Änderungshistorie
 
 ### 27.06.2026
@@ -155,3 +157,14 @@ Die Teamlogos, Spieldetails, Statistik-PDFs, Spielartikel und YouTube-Videos wer
 - Punkteverlauf, Tabellenverlauf, Abschlusstabellen, Kreuztabelle und Saisonbilanz angepasst
 - externen Linkcheck fuer 117 eindeutige VBL-/SAMS-/Logo-/Teamlinks durchgeführt; alle Ziele erreichbar
 - JavaScript-Syntaxcheck und Browsercheck mit 28 Karten, sechs Niederlagen im Filter und fehlerfreier Konsole durchgeführt
+
+### 04.07.2026
+
+- Linkstruktur analog zur veröffentlichten DSHS-Seite auf Spieldetails, offiziellen Spielbericht, Spielstatistik und YouTube vereinheitlicht
+- offiziellen SAMS-Spielbericht für alle 28 Spiele separat verlinkt
+- 27 erreichbare VBL-Spielstatistiken verlinkt und die fehlende Statistik zu #3100 transparent gekennzeichnet
+- 69 VBL-Artikel aus den offiziellen Spieldetailseiten übernommen
+- Kurzberichte für alle 28 Spiele auf drei bis vier belastbare Sätze erweitert
+- Impressum, Datenschutz und Copyright im Footer ergänzt
+- verbliebene Köln-/Straubing-Bezeichner in JavaScript und CSS bereinigt
+- Responsive- und Browsercheck für Desktop, Tablet und Smartphone durchgeführt
