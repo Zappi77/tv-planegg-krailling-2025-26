@@ -112,6 +112,409 @@ const teamLogoUrls = {
   "VCO Dresden": "https://www.volleyball-bundesliga.de/uploads/33ebca47-ee88-4505-80a3-8f625a651bdc/Dresden.png"
 };
 
+const matchArticles = {
+  "3005": [
+    {
+      "title": "Gelungener Saisonauftakt",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778417707",
+      "origin": "VBL"
+    },
+    {
+      "title": "Planegg Krailling entführt die ersten Punk",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778416406",
+      "origin": "VBL"
+    },
+    {
+      "title": "ESA VOLLEYS starten mit ganz viel Elan",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778390194",
+      "origin": "VBL"
+    }
+  ],
+  "3009": [
+    {
+      "title": "Heimspielauftakt geglückt",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778488295",
+      "origin": "VBL"
+    },
+    {
+      "title": "Heimspielpremiere in der 2. Liga Pro",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778438626",
+      "origin": "VBL"
+    }
+  ],
+  "3017": [
+    {
+      "title": "Tiebreak-Niederlage in Leverkusen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778584359",
+      "origin": "VBL"
+    },
+    {
+      "title": "Volleys beweisen Nervenstärke",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778582330",
+      "origin": "VBL"
+    },
+    {
+      "title": "Volleys messen sich mit starkem Aufsteiger",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778557683",
+      "origin": "VBL"
+    }
+  ],
+  "3023": [
+    {
+      "title": "TV Planegg-Krailling feiert 3:0-Heimsieg",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778666503",
+      "origin": "VBL"
+    },
+    {
+      "title": "Planegg-Krailling empfängt den VfL Oythe",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778619414",
+      "origin": "VBL"
+    }
+  ],
+  "3035": [
+    {
+      "title": "Leider noch immer keine Heimspielpunkte",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778774480",
+      "origin": "VBL"
+    },
+    {
+      "title": "Der nächste Mitaufsteiger kommt",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778748206",
+      "origin": "VBL"
+    }
+  ],
+  "3037": [
+    {
+      "title": "Rote Raben erobern die Tabellenspitze",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779003993",
+      "origin": "VBL"
+    },
+    {
+      "title": "Vilsbiburg siegt klar im Spitzenspiel",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778999288",
+      "origin": "VBL"
+    },
+    {
+      "title": "Eine harte Nuss für die Roten Raben",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778955363",
+      "origin": "VBL"
+    },
+    {
+      "title": "Spitzenspiel in Dachau: TVP vs. Vilsbiburg",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778918222",
+      "origin": "VBL"
+    }
+  ],
+  "3047": [
+    {
+      "title": "BBSC ohne Chance",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780749267",
+      "origin": "VBL"
+    },
+    {
+      "title": "Planegg in Berlin zu Gast",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780692918",
+      "origin": "VBL"
+    }
+  ],
+  "3051": [
+    {
+      "title": "Ein fast perfektes Spiel",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779407005",
+      "origin": "VBL"
+    },
+    {
+      "title": "TVP unterliegt Stralsund mit 1:3 zuhause",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779374317",
+      "origin": "VBL"
+    },
+    {
+      "title": "Doppelt in Bayern gefordert",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779337332",
+      "origin": "VBL"
+    },
+    {
+      "title": "Stralsund zu Gast beim TVP",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779289791",
+      "origin": "VBL"
+    }
+  ],
+  "3059": [
+    {
+      "title": "Knappe 2:3-Niederlage vs. Planegg.",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779489769",
+      "origin": "VBL"
+    },
+    {
+      "title": "Straubing will Revanche gegen Planegg",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779481508",
+      "origin": "VBL"
+    }
+  ],
+  "3065": [
+    {
+      "title": "Wichtiger Sieg gegen Waldgirmes",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779590017",
+      "origin": "VBL"
+    },
+    {
+      "title": "TVP empfängt Ligakonkurrent TV Waldgirmes",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779514910",
+      "origin": "VBL"
+    }
+  ],
+  "3072": [
+    {
+      "title": "Köln ohne Punkte in Planegg",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779727791",
+      "origin": "VBL"
+    },
+    {
+      "title": "Der TVP feiert klares 3:0 gegen Köln",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779696989",
+      "origin": "VBL"
+    },
+    {
+      "title": "Köln zu Gast beim TV Planegg-Krailling",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779669627",
+      "origin": "VBL"
+    },
+    {
+      "title": "Nächstes Heimspiel: TVP empfängt Köln",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779653292",
+      "origin": "VBL"
+    }
+  ],
+  "3084": [
+    {
+      "title": "Heimniederlage zum Jahresabschluss",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779813567",
+      "origin": "VBL"
+    },
+    {
+      "title": "Bayerisches Derby zum Jahresabschluss",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779740839",
+      "origin": "VBL"
+    }
+  ],
+  "3086": [
+    {
+      "title": "Souveräner 3:0-Heimsieg zum Jahresauftakt",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779939817",
+      "origin": "VBL"
+    },
+    {
+      "title": "Aufwachen aus dem Winterschlaf",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779929671",
+      "origin": "VBL"
+    },
+    {
+      "title": "TVP empfängt TV Hörde zum Neujahrsstart",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779921672",
+      "origin": "VBL"
+    }
+  ],
+  "3096": [
+    {
+      "title": "TVP besiegt die ESA Grimma Volleys mit 3:1",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780013849",
+      "origin": "VBL"
+    },
+    {
+      "title": "Volleyball-Abend zum Jahresauftakt",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779968820",
+      "origin": "VBL"
+    }
+  ],
+  "3100": [],
+  "3108": [
+    {
+      "title": "Weite Reise & eine Niederlage für Volleys",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780213659",
+      "origin": "VBL"
+    },
+    {
+      "title": "TVP gewinnt 3:0 gegen Leverkusen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780192030",
+      "origin": "VBL"
+    },
+    {
+      "title": "Volleys wollen aus Tief heraus",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780174313",
+      "origin": "VBL"
+    },
+    {
+      "title": "TVP empfängt Leverkusen zum Heimdoppel",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780156002",
+      "origin": "VBL"
+    }
+  ],
+  "3114": [
+    {
+      "title": "Gelungene Revanche",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780102997",
+      "origin": "VBL"
+    },
+    {
+      "title": "Doppelspieltag in Oythe",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780044213",
+      "origin": "VBL"
+    }
+  ],
+  "3126": [
+    {
+      "title": "Trainerwunsch Punktgewinn nicht erfüllt",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780386059",
+      "origin": "VBL"
+    },
+    {
+      "title": "Planegg sichert sich zu Hause 3 Punkte",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780381762",
+      "origin": "VBL"
+    },
+    {
+      "title": "Und wieder geht’s nach Bayern …",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780342595",
+      "origin": "VBL"
+    },
+    {
+      "title": "TVP empfängt Markkleeberg",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780311992",
+      "origin": "VBL"
+    }
+  ],
+  "3128": [
+    {
+      "title": "Mit zehn Punkten Vorsprung Tabellenführer",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780473536",
+      "origin": "VBL"
+    }
+  ],
+  "3138": [
+    {
+      "title": "TVP gewinnt 3:2 gegen BBSC Berlin",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780561336",
+      "origin": "VBL"
+    },
+    {
+      "title": "TVP empfängt BBSC Berlin",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780519025",
+      "origin": "VBL"
+    }
+  ],
+  "3142": [
+    {
+      "title": "Wieder keine Punkte im Heimspiel",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780757166",
+      "origin": "VBL"
+    },
+    {
+      "title": "Spitzenteam in Stralsund",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780709867",
+      "origin": "VBL"
+    }
+  ],
+  "3150": [
+    {
+      "title": "TVP unterliegt NawaRo Straubing mit 0:3",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780906912",
+      "origin": "VBL"
+    },
+    {
+      "title": "3:0-Auswärtssieg über Planegg-Krailling!",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780903772",
+      "origin": "VBL"
+    },
+    {
+      "title": "Auswärtsderby!",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780870555",
+      "origin": "VBL"
+    },
+    {
+      "title": "Derby-Time gegen NawaRo Straubing",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780833989",
+      "origin": "VBL"
+    }
+  ],
+  "3156": [
+    {
+      "title": "Waldgirmes ohne Zugriff",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781014868",
+      "origin": "VBL"
+    }
+  ],
+  "3163": [
+    {
+      "title": "Köln verliert 1:3 gegen TVP",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781163185",
+      "origin": "VBL"
+    },
+    {
+      "title": "Köln vs. TVP: Heimspiel mit Revanchechance",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781124832",
+      "origin": "VBL"
+    }
+  ],
+  "3175": [
+    {
+      "title": "Historischer Abschluss: TVP siegt im Derby",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781325106",
+      "origin": "VBL"
+    },
+    {
+      "title": "Wichtiges Heimspiel und bayerisches Derby",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781251857",
+      "origin": "VBL"
+    },
+    {
+      "title": "Letztes Heimspiel: Derby-Time!",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781251252",
+      "origin": "VBL"
+    }
+  ],
+  "3177": [
+    {
+      "title": "Emotionen am Überkochen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781170708",
+      "origin": "VBL"
+    },
+    {
+      "title": "Alle in die Halle",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781136765",
+      "origin": "VBL"
+    }
+  ],
+  "3186": [
+    {
+      "title": "VCO unterliegt Planegg-Krailling mit 2:3",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779294785",
+      "origin": "VBL"
+    },
+    {
+      "title": "Das nächste Doppelheimspiel - Wochenende",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779246051",
+      "origin": "VBL"
+    }
+  ],
+  "3200": [
+    {
+      "title": "Unglückliche 2:3 Niederlage des VCO",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780216656",
+      "origin": "VBL"
+    },
+    {
+      "title": "TVP siegt im Tiebreak gegen Dresden",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780203228",
+      "origin": "VBL"
+    },
+    {
+      "title": "TVP empfängt VCO Dresden",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780156022",
+      "origin": "VBL"
+    }
+  ]
+};
+
 const youtubeViewsDate = "27.06.2026";
 
 const youtubeViews = {
@@ -607,7 +1010,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778417707",
     "summary": [
-      "Der Saisonauftakt in der Sparda 2. Liga Pro ist geglückt. Der TV Planegg-Krailling kann sich auswärts 3:0 gegen die ESA Grimma Volleys durchsetzen."
+      "Der Saisonauftakt in der Sparda 2. Liga Pro ist geglückt.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:23, 25:21, 25:14.",
+      "Als MVPs wurden Nora Harner für Planegg und Meret Singer für ESA Grimma Volleys ausgezeichnet."
     ],
     "rankAfter": 3,
     "videoUrl": "https://www.youtube.com/live/Gjn4jRFiAkQ?si=TipjmW7FeW_UDr5u",
@@ -646,7 +1051,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778488295",
     "summary": [
-      "TV Planegg-Krailling feiert klaren 3:0-Sieg gegen Eintracht Spontent Düsseldorf."
+      "TV Planegg-Krailling feiert klaren 3:0-Sieg gegen Eintracht Spontent Düsseldorf.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:17, 25:13, 25:10.",
+      "Als MVPs wurden Nora Harner für Planegg und Carlotta Strube für Eintracht Spontent Düsseldorf ausgezeichnet."
     ],
     "rankAfter": 1,
     "videoUrl": "https://www.youtube.com/watch?v=zWdmPaE1rDc&pp=ygUtRFlOIEVpbnRyYWNodCBTcG9udGVudCBEw7xzc2VsZG9yZiBUViBQbGFuZWdn",
@@ -687,7 +1094,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778584359",
     "summary": [
-      "Der TV Planegg-Krailling verliert in einem umkämpften Spiel im Tiebreak gegen die BayerVolleys Leverkusen (25:18, 18:25, 22:25, 25:20, 15:9)."
+      "Der TV Planegg-Krailling verliert in einem umkämpften Spiel im Tiebreak gegen die BayerVolleys Leverkusen (25:18, 18:25, 22:25, 25:20, 15:9).",
+      "Die Entscheidung fiel im Tie-Break, den Planegg nach 9:15 abgeben musste; die Sätze aus TVP-Sicht endeten 18:25, 25:18, 25:22, 20:25, 9:15.",
+      "Als MVPs wurden Elisabeth Kettenbach für Planegg und Betty Lange für BayerVolleys Leverkusen ausgezeichnet."
     ],
     "rankAfter": 3,
     "videoUrl": "https://www.youtube.com/watch?v=fH_9RVPfFrw",
@@ -726,7 +1135,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778666503",
     "summary": [
-      "Am Samstagabend gewann der TV Planegg-Krailling sein Heimspiel in der 2. Bundesliga Pro souverän mit 3:0 gegen den VfL Oythe. Damit sichert sich das Team von Trainer Sepp Wolf drei weitere Punkte."
+      "Am Samstagabend gewann der TV Planegg-Krailling sein Heimspiel in der 2. Bundesliga Pro souverän mit 3:0 gegen den VfL Oythe.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:18, 25:23, 25:20.",
+      "Als MVPs wurden Elisabeth Kettenbach für Planegg und Maria Petkova für VfL Oythe ausgezeichnet."
     ],
     "rankAfter": 1,
     "videoUrl": "https://www.youtube.com/live/BsMLuFLu5Aw?si=jFgiaSTWp69g1si8",
@@ -765,7 +1176,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778774480",
     "summary": [
-      "Das dritte Heimspiel der Neuseenland-Volleys Markkleeberg gegen einen weiteren Mitaufsteiger, die Damen des Turnvereins Planegg-Krailling 1907 e.V. ging leider verloren."
+      "Das dritte Heimspiel der Neuseenland-Volleys Markkleeberg gegen einen weiteren Mitaufsteiger, die Damen des Turnvereins Planegg-Krailling 1907 e. V.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:17, 25:20, 25:23.",
+      "Als MVPs wurden Elisabeth Kettenbach für Planegg und Bianka Werner für Neuseenland-Volleys Markkleeberg ausgezeichnet."
     ],
     "rankAfter": 1,
     "videoUrl": "https://www.youtube.com/live/0LeWZqA1avQ?si=NtO5nB2EvGkItsX-",
@@ -804,7 +1217,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779003993",
     "summary": [
-      "Das war eine beeindruckende Vorstellung: In 68 Minuten besiegten die Roten Raben den bisherigen Tabellenführer TV Planegg-Krailing mit 3:0. Damit ist Vilsbiburg neuer Tabellenführer."
+      "Das war eine beeindruckende Vorstellung: In 68 Minuten besiegten die Roten Raben den bisherigen Tabellenführer TV Planegg-Krailing mit 3:0. Damit ist Vilsbiburg neuer Tabellenführer.",
+      "Planegg verlor die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 23:25, 17:25, 16:25.",
+      "Als MVPs wurden Nora Harner für Planegg und Pia Fernau für Rote Raben Vilsbiburg ausgezeichnet."
     ],
     "rankAfter": 2,
     "videoUrl": "https://www.youtube.com/live/-kFy8PoVW8E?si=ZvNqDlxT1lGk-ARM",
@@ -845,7 +1260,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779294785",
     "summary": [
-      "Der VCO Dresden hat am Samstag, den 15. November, vor heimischem Publikum eine intensive und hochklassige Partie gegen den TV Planegg-Krailling bestritten. Das Spiel endete nach fünf spannenden Sätzen"
+      "Der VCO Dresden hat am Samstag, den 15. November, vor heimischem Publikum eine intensive und hochklassige Partie gegen den TV Planegg-Krailling bestritten.",
+      "Die Entscheidung fiel im Tie-Break, den Planegg mit 15:8 für sich entschied; die Sätze aus TVP-Sicht endeten 27:25, 25:27, 28:26, 17:25, 15:8.",
+      "Als MVPs wurden Julia Ziegler für Planegg und Lena Olliges für VCO Dresden ausgezeichnet."
     ],
     "rankAfter": 5,
     "videoUrl": "https://www.youtube.com/live/doviBxEJPao?si=s3PJThvOnp9SdhaD",
@@ -885,7 +1302,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779407005",
     "summary": [
-      "Zum Auftakt des Doppelspieltages konnten die Sparkassen Wildcats Stralsund einen weiteren Auswärtssieg verbuchen"
+      "Zum Auftakt des Doppelspieltages konnten die Sparkassen Wildcats Stralsund einen weiteren Auswärtssieg verbuchen.",
+      "Planegg geriet früh in Rückstand und konnte die Partie nicht mehr drehen; aus TVP-Sicht lauteten die Satzstände 15:25, 21:25, 25:19, 18:25.",
+      "Als MVPs wurden Anne Miller für Planegg und Gesa Brandstrup für Sparkassen Wildcats Stralsund ausgezeichnet."
     ],
     "rankAfter": 6,
     "videoUrl": "https://www.youtube.com/live/A3XdG9r6cjo?si=Ujh4zDVOxAiWu0Qh",
@@ -926,7 +1345,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779489769",
     "summary": [
-      "NawaRo Straubing beendet das Heimspielwochenende mit einer denkbar knappen 2:3-Niederlage gegen den TV Planegg-Krailling (25:23 22:25 13:25 25:14 12:15)."
+      "NawaRo Straubing beendet das Heimspielwochenende mit einer denkbar knappen 2:3-Niederlage gegen den TV Planegg-Krailling (25:23 22:25 13:25 25:14 12:15).",
+      "Die Entscheidung fiel im Tie-Break, den Planegg mit 15:12 für sich entschied; die Sätze aus TVP-Sicht endeten 23:25, 25:22, 25:13, 14:25, 15:12.",
+      "Als MVPs wurden Julia Ziegler für Planegg und Maia Rackel für NawaRo Straubing ausgezeichnet."
     ],
     "rankAfter": 7,
     "videoUrl": "https://www.youtube.com/live/Gbc-NFKxP_c?si=GwDipqBfGvkwU5D1",
@@ -966,7 +1387,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779590017",
     "summary": [
-      "Am Samstag gewinnt der Vorjahresmeister der 2. Bundesliga Süd Planegg-Krailling gegen Vizemeister Waldgirmes. Nach klarem Start wurde es nach Satz 3 noch eng, doch der TVPK kann sich 3 Punkte sichern."
+      "Am Samstag gewinnt der Vorjahresmeister der 2. Bundesliga Süd Planegg-Krailling gegen Vizemeister Waldgirmes.",
+      "Nur den 3. Satz gab der TVP ab; aus TVP-Sicht lauteten die Satzstände 25:18, 25:14, 23:25, 25:20.",
+      "Als MVPs wurden Joana Huber für Planegg und Leonie Amann für TV Waldgirmes ausgezeichnet."
     ],
     "rankAfter": 5,
     "videoUrl": "https://www.youtube.com/live/pwomfN_sZbE?si=58MUexnGUWxOjQ3Z",
@@ -1005,7 +1428,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779727791",
     "summary": [
-      "DSHS SnowTrex Köln unterlag beim TV Planegg-Krailling mit 0:3 (22:25, 16:25, 19:25). Nach einem ausgeglichenen ersten Satz setzten sich die Gastgeberinnen verdient durch."
+      "DSHS SnowTrex Köln unterlag beim TV Planegg-Krailling mit 0:3 (22:25, 16:25, 19:25). Nach einem ausgeglichenen ersten Satz setzten sich die Gastgeberinnen verdient durch.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:22, 25:16, 25:19.",
+      "Als MVPs wurden Nadine Yvonne Bernadette Raß für Planegg und Annika Stenchly für DSHS SnowTrex Köln ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/watch?v=PJv4qotJzt8&t=7s",
@@ -1046,7 +1471,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779813567",
     "summary": [
-      "Am Sonntagnachmittag verlor der TV Dingolfing das bayerische Derby gegen den TV Planegg-Krailling zum Jahresabschluss mit 1:3."
+      "Am Sonntagnachmittag verlor der TV Dingolfing das bayerische Derby gegen den TV Planegg-Krailling zum Jahresabschluss mit 1:3.",
+      "Nur den 3. Satz gab der TVP ab; aus TVP-Sicht lauteten die Satzstände 25:22, 25:15, 23:25, 25:13.",
+      "Als MVPs wurden Joana Huber für Planegg und Lisa Winkler für TV Dingolfing ausgezeichnet."
     ],
     "rankAfter": 5,
     "videoUrl": "https://www.youtube.com/live/qXuhLS4Zca0?si=uskzzazqT68Av5pS",
@@ -1085,7 +1512,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779939817",
     "summary": [
-      "Der TV Planegg-Krailling startet mit einem klaren 3:0 gegen den TV Hörde ins neue Jahr. Mit einer geschlossenen Teamleistung sicherten sich die Gastgeberinnen die vollen drei Punkte."
+      "Der TV Planegg-Krailling startet mit einem klaren 3:0 gegen den TV Hörde ins neue Jahr. Mit einer geschlossenen Teamleistung sicherten sich die Gastgeberinnen die vollen drei Punkte.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:18, 25:18, 25:23.",
+      "Als MVPs wurden Joana Huber für Planegg und Maren Mäß für TV Hörde ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/SwlZ6I3X1kI?si=JQfUYSfNvwRHcSTA",
@@ -1125,7 +1554,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780013849",
     "summary": [
-      "Der TV Planegg-Krailling hat sich im Heimspiel gegen die ESA Grimma Volleys mit einem verdienten 3:1-Erfolg durchgesetzt und damit wichtige Punkte in der 2. Bundesliga Pro gesammelt."
+      "Der TV Planegg-Krailling hat sich im Heimspiel gegen die ESA Grimma Volleys mit einem verdienten 3:1-Erfolg durchgesetzt und damit wichtige Punkte in der 2. Bundesliga Pro gesammelt.",
+      "Nach dem verlorenen Auftaktsatz drehte der TVP die Partie; aus TVP-Sicht lauteten die Satzstände 23:25, 25:15, 25:16, 25:19.",
+      "Als MVPs wurden Julia Ziegler für Planegg und Marie Dreblow für ESA Grimma Volleys ausgezeichnet."
     ],
     "rankAfter": 3,
     "videoUrl": "https://www.youtube.com/live/mQLVg7K8GK0?si=ULImqzRO606LylAF",
@@ -1165,7 +1596,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780102997",
     "summary": [
-      "VfL Oythe schlägt TV Planegg-Krailling mit 3:1"
+      "VfL Oythe schlägt TV Planegg-Krailling mit 3:1.",
+      "Nach gutem Beginn kippte die Partie zugunsten des Gegners; aus TVP-Sicht lauteten die Satzstände 25:21, 17:25, 18:25, 21:25.",
+      "Als MVPs wurden Nadine Yvonne Bernadette Raß für Planegg und Maria Petkova für VfL Oythe ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/Mx45mfF-7RU?si=au6COd4vnLcnONM5",
@@ -1204,7 +1637,9 @@ const games = [
     ],
     "articleUrl": "",
     "summary": [
-      "Der TV Planegg-Krailling gewinnt das Auswärtsspiel bei Eintracht Spontent Düsseldorf klar mit 3:0 (25:15, 25:19, 25:23)."
+      "Der TV Planegg-Krailling gewinnt das Auswärtsspiel bei Eintracht Spontent Düsseldorf klar mit 3:0 (25:15, 25:19, 25:23).",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:15, 25:19, 25:23.",
+      "Als MVPs wurden Julia Ziegler für Planegg und Carlotta Strube für Eintracht Spontent Düsseldorf ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/watch?v=sQVChYWZOpY&t=33s&pp=ygUtRFlOIEVpbnRyYWNodCBTcG9udGVudCBEw7xzc2VsZG9yZiBUViBQbGFuZWdn",
@@ -1243,7 +1678,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780213659",
     "summary": [
-      "600 Kilometer hin, knapp 90 Minuten gespielt, 600 Kilometer zurück"
+      "600 Kilometer hin, knapp 90 Minuten gespielt, 600 Kilometer zurück.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:22, 25:19, 25:17.",
+      "Als MVPs wurden Joana Huber für Planegg und Svenja Enning für BayerVolleys Leverkusen ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/watch?v=a27bL_TTMgg",
@@ -1284,7 +1721,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780216656",
     "summary": [
-      "Der VCO Dresden trat im tiefen Bayern gegen den TV Planegg Krailling an und lieferte sich ein intensives und hochklassiges Duell, das erst im Tie-Break entschieden wurde. Trotz großer kämpferischer"
+      "Der VCO Dresden trat im tiefen Bayern gegen den TV Planegg Krailling an und lieferte sich ein intensives und hochklassiges Duell, das erst im Tie-Break entschieden wurde. Trotz großer kämpferischer.",
+      "Die Entscheidung fiel im Tie-Break, den Planegg mit 15:13 für sich entschied; die Sätze aus TVP-Sicht endeten 22:25, 25:15, 25:23, 16:25, 15:13.",
+      "Als MVPs wurden Elisabeth Kettenbach für Planegg und Zoe Albert für VCO Dresden ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/ehyu1eW9vmQ?si=d96MMdX1eBh6X5jV",
@@ -1323,7 +1762,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780386059",
     "summary": [
-      "„… wollen wir im Saisonendspurt nochmal Vollgas geben und gegen Planegg das erste Mal versuchen, auch den Top-Teams der Liga Punkte zu entlocken“, hatte Chefcoach Tim Reichenbach vor dem Spiel gesagt"
+      "„… wollen wir im Saisonendspurt nochmal Vollgas geben und gegen Planegg das erste Mal versuchen, auch den Top-Teams der Liga Punkte zu entlocken“, hatte Chefcoach Tim Reichenbach vor dem Spiel gesagt.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:14, 25:17, 25:19.",
+      "Als MVPs wurden Joana Huber für Planegg und Tabea-Éliane Dreiack für Neuseenland-Volleys Markkleeberg ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/XBvQ1PBX48M?si=A6YrMhQtRHZV4tAv",
@@ -1363,7 +1804,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780473536",
     "summary": [
-      "Was für ein Volleyball-Abend! Die Roten Raben haben ihren Fans ein Spiel voller Emotionen, Kampfgeist und Nervenstärke geschenkt – und sich am Ende mit einem hart erkämpften 3:1-Sieg belohnt"
+      "Was für ein Volleyball-Abend! Die Roten Raben haben ihren Fans ein Spiel voller Emotionen, Kampfgeist und Nervenstärke geschenkt – und sich am Ende mit einem hart erkämpften 3:1-Sieg belohnt.",
+      "Planegg geriet früh in Rückstand und konnte die Partie nicht mehr drehen; aus TVP-Sicht lauteten die Satzstände 22:25, 25:16, 19:25, 20:25.",
+      "Als MVPs wurden Joana Huber für Planegg und Tina De Groot für Rote Raben Vilsbiburg ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/_3V4RLmLpqE?si=4ial_DsSw71TlIvZ",
@@ -1404,7 +1847,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780561336",
     "summary": [
-      "In einem umkämpften Heimspiel setzte sich der TV Planegg-Krailling nach fünf Sätzen gegen den BBSC Berlin durch. Nach Startschwierigkeiten entschied der TVP das Spiel im Tiebreak für sich."
+      "In einem umkämpften Heimspiel setzte sich der TV Planegg-Krailling nach fünf Sätzen gegen den BBSC Berlin durch. Nach Startschwierigkeiten entschied der TVP das Spiel im Tiebreak für sich.",
+      "Die Entscheidung fiel im Tie-Break, den Planegg mit 15:6 für sich entschied; die Sätze aus TVP-Sicht endeten 18:25, 25:19, 21:25, 25:13, 15:6.",
+      "Als MVPs wurden Nora Harner für Planegg und Paula Reinisch für BBSC Berlin ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/LZNx_heSc3Q?si=08JliG5SST2ae2ut",
@@ -1443,7 +1888,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780757166",
     "summary": [
-      "Ein paar gute Aktionen reichen nicht für einen Erfolg"
+      "Ein paar gute Aktionen reichen nicht für einen Erfolg.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:22, 25:21, 25:13.",
+      "Als MVPs wurden Elisabeth Kettenbach für Planegg und Gesa Brandstrup für Sparkassen Wildcats Stralsund ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/YljQiFFwGN0?si=ULWLN5mdJ73P7mp5",
@@ -1482,7 +1929,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780749267",
     "summary": [
-      "Gegen den Tabellenvierten TV Planegg Krailling gelang den Berlinerinnen kein Achtungserfolg."
+      "Gegen den Tabellenvierten TV Planegg Krailling gelang den Berlinerinnen kein Achtungserfolg.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:12, 25:11, 31:29.",
+      "Als MVPs wurden Joana Huber für Planegg und Paula Reinisch für BBSC Berlin ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/4COgbX8hb5w?si=bQSfY16VMRjvuvaG",
@@ -1521,7 +1970,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780906912",
     "summary": [
-      "Der TV Planegg-Krailling muss sich im Heimspiel gegen NawaRo Straubing deutlich mit 0:3 geschlagen geben (18:25,19:25,21:25). Straubing überzeugte mit einer konsequenten Leistung und gewann verdient."
+      "Der TV Planegg-Krailling muss sich im Heimspiel gegen NawaRo Straubing deutlich mit 0:3 geschlagen geben (18:25,19:25,21:25). Straubing überzeugte mit einer konsequenten Leistung und gewann verdient.",
+      "Planegg verlor die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 18:25, 19:25, 21:25.",
+      "Als MVPs wurden Elisabeth Kettenbach für Planegg und Maia Rackel für NawaRo Straubing ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/tSHqf8A2yi4?si=0p_Er4aEW3bMdXG2",
@@ -1560,7 +2011,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781014868",
     "summary": [
-      "TV Waldgirmes – TV Planegg-Krailling 0:3 / 51:75 (20:25 15:25 16:25)."
+      "TV Waldgirmes – TV Planegg-Krailling 0:3 / 51:75 (20:25 15:25 16:25).",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:20, 25:15, 25:16.",
+      "Als MVPs wurden Elisabeth Kettenbach für Planegg und Leonie Amann für TV Waldgirmes ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/0U7HQppWtvc?si=JBSzsPGRX_EebxHu",
@@ -1599,7 +2052,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781170708",
     "summary": [
-      "Am Samstagabend empfingen die Damen des TV Hörde zum letzten Heimspiel der Saison 2025/26 in der Sparda 2. Liga Pro den TV Planegg-Krailing."
+      "Am Samstagabend empfingen die Damen des TV Hörde zum letzten Heimspiel der Saison 2025/26 in der Sparda 2. Liga Pro den TV Planegg-Krailing.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:21, 25:20, 25:21.",
+      "Als MVPs wurden Jenny Wickler für Planegg und Franziska Finke für TV Hörde ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/CA6pF3cWZ28?si=wDsCGsrlAMjZ5qX5",
@@ -1639,7 +2094,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781163185",
     "summary": [
-      "Trotz eines kämpferischen dritten Satzes und mehrerer taktischer Umstellungen von Cheftrainer Jimmy Czimek musste sich DSHS SnowTrex Köln am Sonntag in der Halle 22 dem TVP mit 1:3 geschlagen geben."
+      "Trotz eines kämpferischen dritten Satzes und mehrerer taktischer Umstellungen von Cheftrainer Jimmy Czimek musste sich DSHS SnowTrex Köln am Sonntag in der Halle 22 dem TVP mit 1:3 geschlagen geben.",
+      "Nur den 3. Satz gab der TVP ab; aus TVP-Sicht lauteten die Satzstände 25:14, 25:20, 24:26, 25:17.",
+      "Als MVPs wurden Elisabeth Kettenbach für Planegg und Hannah Zoe Bolsius für DSHS SnowTrex Köln ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/watch?v=XQjxnNXWJ6E",
@@ -1678,7 +2135,9 @@ const games = [
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781325106",
     "summary": [
-      "Der TV Planegg-Krailling gewann am Samstagabend mit 3:0 gegen den TV Dingolfing und schloss damit seine historische Debütsaison in der 2. Liga Pro auf dem sensationellen vierten Tabellenplatz ab."
+      "Der TV Planegg-Krailling gewann am Samstagabend mit 3:0 gegen den TV Dingolfing und schloss damit seine historische Debütsaison in der 2. Liga Pro auf dem sensationellen vierten Tabellenplatz ab.",
+      "Planegg gewann die Partie in drei Sätzen; aus TVP-Sicht lauteten die Satzstände 25:23, 25:23, 25:19.",
+      "Als MVPs wurden Joana Huber für Planegg und Franziska Koob für TV Dingolfing ausgezeichnet."
     ],
     "rankAfter": 4,
     "videoUrl": "https://www.youtube.com/live/_mFxBtBgX-k?si=WEHl_rps-zVBu-75",
